@@ -3,26 +3,26 @@
 <head>
 <meta charset="UTF-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-<title>Brylle John Yatong — Software Developer</title>
-<meta name="description" content="Software Developer based in Cebu, Philippines. 4 years of experience building enterprise web apps with React, .NET, Node.js, Golang, and Telerik Reporting." />
+<title>Brylle John Yatong — Full Stack Software Engineer</title>
+<meta name="description" content="Full Stack Software Engineer in Cebu, Philippines with 4+ years of experience. C#, .NET, Blazor, React, Azure, business applications, and OpenAI API integration." />
 <meta name="author" content="Brylle John Yatong" />
-<meta name="keywords" content="Brylle John Yatong, Software Developer, React, .NET, Node.js, Golang, Telerik Reporting, Cebu Philippines" />
+<meta name="keywords" content="Brylle John Yatong, Full Stack Software Engineer, C#, .NET, Blazor, React, Azure, OpenAI API, Cebu Philippines" />
 
 <!-- Open Graph (Facebook, LinkedIn, Messenger previews) -->
 <meta property="og:type" content="website" />
-<meta property="og:title" content="Brylle John Yatong — Software Developer" />
-<meta property="og:description" content="Software Developer based in Cebu, Philippines. Building enterprise-grade web apps with React, .NET, Node.js, and Golang." />
-<meta property="og:url" content="https://brylle-yatong.netlify.app" />
+<meta property="og:title" content="Brylle John Yatong — Full Stack Software Engineer" />
+<meta property="og:description" content="Full Stack Software Engineer building .NET and React applications, document workflows, billing systems, and AI integrations." />
+<meta property="og:url" content="https://brylleyatong.github.io/brylle-yatong.github.io/" />
 <meta property="og:site_name" content="Brylle John Yatong Portfolio" />
 <meta property="og:locale" content="en_US" />
 
 <!-- Twitter / X Card -->
 <meta name="twitter:card" content="summary" />
-<meta name="twitter:title" content="Brylle John Yatong — Software Developer" />
-<meta name="twitter:description" content="Software Developer based in Cebu, Philippines. Building enterprise-grade web apps with React, .NET, Node.js, and Golang." />
+<meta name="twitter:title" content="Brylle John Yatong — Full Stack Software Engineer" />
+<meta name="twitter:description" content="Full Stack Software Engineer building .NET and React applications, document workflows, billing systems, and AI integrations." />
 
 <!-- Canonical URL -->
-<link rel="canonical" href="https://brylle-yatong.netlify.app" />
+<link rel="canonical" href="https://brylleyatong.github.io/brylle-yatong.github.io/" />
 
 <link href="https://fonts.googleapis.com/css2?family=Sora:wght@300;400;500;600&family=Instrument+Serif:ital@0;1&display=swap" rel="stylesheet" />
 <style>
@@ -35,8 +35,8 @@
     --border: rgba(255,255,255,0.06);
     --border-md: rgba(255,255,255,0.1);
     --text: #d4d8e4;
-    --text-soft: #7a8099;
-    --text-muted: #444b63;
+    --text-soft: #a1a9bd;
+    --text-muted: #8e98b0;
     --accent: #64ffda;
     --accent-dim: rgba(100,255,218,0.08);
     --accent-border: rgba(100,255,218,0.18);
@@ -338,6 +338,16 @@
   .footer-note a { color: var(--text-soft); text-decoration: none; }
   .footer-note a:hover { color: var(--accent-text); }
 
+  .project { padding: 1.5rem 0; border-bottom: 1px solid var(--border-md); }
+  .project + .project { margin-top: 1rem; }
+  .section-label, .exp-period, .tag, .nav-item, .social-link, .skills-block-title { font-size: 0.875rem; }
+  .social-links { flex-wrap: wrap; }
+  a:focus-visible { outline: 2px solid var(--accent); outline-offset: 5px; }
+  @media (prefers-reduced-motion: reduce) {
+    html { scroll-behavior: auto; }
+    *, *::before, *::after { transition: none !important; }
+    .cursor-glow { display: none; }
+  }
   /* MOBILE */
   @media (max-width: 768px) {
     .layout { grid-template-columns: 1fr; }
@@ -348,7 +358,8 @@
       border-right: none;
       border-bottom: 1px solid var(--border);
     }
-    .nav { display: none; }
+    .nav { flex-direction: row; flex-wrap: wrap; gap: 1rem; margin-bottom: 1.5rem; }
+    .nav-item::before { display: none; }
     .right { padding: 3rem 1.5rem 5rem; }
     .exp-item { grid-template-columns: 1fr; gap: 0.5rem; }
     .cursor-glow { display: none; }
@@ -365,18 +376,19 @@
   <aside class="left">
     <div class="left-top">
       <h1 class="left-name">Brylle John<br>Yatong</h1>
-      <p class="left-title">Software Developer</p>
-      <p class="left-tagline">I build reliable, enterprise-grade software — from React frontends to .NET backends and industrial CMS platforms.</p>
+      <p class="left-title">Full Stack Software Engineer</p>
+      <p class="left-tagline">I build business applications with C#, .NET, Blazor, and React, from document workflows and billing systems to AI-powered chat.</p>
 
       <nav class="nav">
         <a href="#about" class="nav-item active">About</a>
         <a href="#experience" class="nav-item">Experience</a>
+        <a href="#projects" class="nav-item">Projects</a>
         <a href="#skills" class="nav-item">Skills</a>
       </nav>
     </div>
 
     <div class="social-links">
-      <a href="https://www.linkedin.com/in/brylle-john-yatong-b26660233/" target="_blank" class="social-link">
+      <a href="https://www.linkedin.com/in/brylle-john-yatong-b26660233/" target="_blank" rel="noopener noreferrer" class="social-link">
         <svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433c-1.144 0-2.063-.926-2.063-2.065 0-1.138.92-2.063 2.063-2.063 1.14 0 2.064.925 2.064 2.063 0 1.139-.925 2.065-2.064 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/></svg>
         LinkedIn
       </a>
@@ -388,107 +400,71 @@
 
     <!-- ABOUT -->
     <section class="section" id="about">
-      <p class="section-label">About</p>
+      <h2 class="section-label">About</h2>
       <div class="about-text">
-        <p>
-          I'm a software developer based in <strong>Cebu, Philippines</strong> with 4 years of experience building web applications for enterprise clients. My work spans the full stack — from crafting responsive <strong>React</strong> frontends to engineering robust <strong>.NET</strong> backends and everything in between.
-        </p>
-        <p>
-          Currently, I develop and maintain <strong>CMS platforms for oil and rig companies</strong> through an outsourced arrangement, working closely with a senior lead who manages client relationships in the energy sector. My day-to-day involves building features, integrating APIs, and generating enterprise reports using <strong>Telerik Reporting</strong>.
-        </p>
-        <p>
-          Before moving into .NET, I spent two years focused on frontend development — building component-driven UIs in <strong>React</strong> and integrating backend services built with <strong>Node.js</strong> and <strong>Golang</strong>. That breadth across the stack shapes how I approach problems today.
-        </p>
+        <p>I'm a <strong>Full Stack Software Engineer based in Cebu, Philippines</strong> with over four years of professional experience building, maintaining, and supporting business applications.</p>
+        <p>At <strong>Aquip.io</strong>, I work on Australian client applications across oil and gas decommissioning and NDIS services. My work includes <strong>C#/.NET and Blazor development, PDF generation, billing workflows, reporting, access controls, and production troubleshooting</strong>.</p>
+        <p>I also integrated the <strong>OpenAI API</strong> into an in-app chatbot through an ASP.NET Core backend, with recent conversation history and server-side API credentials. Earlier at <strong>DNA Micro</strong>, I built React interfaces and REST APIs with Node.js and Express.</p>
+        <p>I'm looking for <strong>fully remote software engineering roles</strong> where I can contribute across application development, integrations, and production support. <a href="mailto:brylleyatong@gmail.com">Get in touch by email</a>.</p>
       </div>
     </section>
 
     <!-- EXPERIENCE -->
     <section class="section" id="experience">
-      <p class="section-label">Experience</p>
+      <h2 class="section-label">Experience</h2>
 
-      <div class="exp-item">
-        <div class="exp-period">2024 —<br>Present</div>
+
+      <article class="exp-item">
+        <div class="exp-period">Apr 2024<br>Present</div>
         <div>
-          <div class="exp-role">
-            .NET Developer
-            <span class="badge-live">Current</span>
-            <span class="arrow">↗</span>
-          </div>
-          <div class="exp-company">Outsourced Software Development · Oil &amp; Rig Sector</div>
-          <p class="exp-desc">
-            Developing and maintaining enterprise CMS platforms for oil and rig companies. Responsible for end-to-end feature development, backend service engineering, and generating complex enterprise reports using Telerik Reporting. Collaborate within a team managed by a senior lead who interfaces directly with clients in the energy sector.
-          </p>
-          <div class="tags">
-            <span class="tag">.NET</span>
-            <span class="tag">C#</span>
-            <span class="tag">Telerik Reporting</span>
-            <span class="tag">CMS</span>
-            <span class="tag">REST APIs</span>
-          </div>
+          <h3 class="exp-role">Full Stack Engineer / .NET Engineer</h3>
+          <div class="exp-company">Aquip.io · Cebu, Philippines</div>
+          <p class="exp-desc">Develop and maintain business applications using C#, .NET, Blazor, JavaScript, React, and Go. Translate client workflows into features across the UI, backend, and database.</p>
+          <p class="exp-desc">Build document-generation workflows for ESSO and contribute to HelpingMinds billing, reporting, user roles, and permissions. Investigate production issues, maintain Azure development and test databases, and deploy changes through Azure DevOps.</p>
+          <div class="tags"><span class="tag">C# / .NET</span><span class="tag">Blazor</span><span class="tag">React</span><span class="tag">PostgreSQL</span><span class="tag">Azure DevOps</span><span class="tag">Production support</span></div>
         </div>
-      </div>
-
-      <div class="exp-item">
-        <div class="exp-period">2022 —<br>2024</div>
+      </article>
+      <article class="exp-item">
+        <div class="exp-period">Jan 2022<br>Apr 2024</div>
         <div>
-          <div class="exp-role">
-            Frontend Developer
-            <span class="arrow">↗</span>
-          </div>
-          <div class="exp-company">Software Development Projects</div>
-          <p class="exp-desc">
-            Built dynamic, component-driven web applications using React across a range of client projects. Designed responsive, accessible UIs and integrated with REST APIs. Collaborated with backend teams on services built in Node.js and Golang to deliver cohesive full-stack products.
-          </p>
-          <div class="tags">
-            <span class="tag">React</span>
-            <span class="tag">JavaScript</span>
-            <span class="tag">Node.js</span>
-            <span class="tag">Golang</span>
-            <span class="tag">HTML / CSS</span>
-          </div>
+          <h3 class="exp-role">Full Stack Engineer / JavaScript Developer</h3>
+          <div class="exp-company">DNA Micro · Cebu, Philippines</div>
+          <p class="exp-desc">Developed responsive React applications and REST APIs using Node.js and Express. Implemented backend business logic, maintained existing applications, and delivered feature upgrades.</p>
+          <p class="exp-desc">Troubleshot application bottlenecks, conducted unit testing, and participated in code reviews throughout the development lifecycle.</p>
+          <div class="tags"><span class="tag">React</span><span class="tag">JavaScript</span><span class="tag">Node.js</span><span class="tag">Express</span><span class="tag">REST APIs</span><span class="tag">Unit testing</span></div>
         </div>
-      </div>
+      </article>
+    </section>
 
+    <section class="section" id="projects" aria-labelledby="projects-heading">
+      <h2 class="section-label" id="projects-heading">Selected project contributions</h2>
+      <article class="project">
+        <h3 class="exp-role">ESSO Portal</h3>
+        <p class="exp-company">Oil and gas decommissioning workflows · Aquip.io</p>
+        <p class="exp-desc">Developed document workflows that render Blazor components with Playwright and combine the generated PDFs with existing documentation.</p>
+        <p class="exp-desc">Integrated an OpenAI-powered chatbot through ASP.NET Core. The backend retrieves up to ten recent conversation messages for context and reads API credentials from server configuration.</p>
+        <div class="tags"><span class="tag">C# / ASP.NET Core</span><span class="tag">Blazor</span><span class="tag">Playwright</span><span class="tag">PDF processing</span><span class="tag">OpenAI API</span></div>
+      </article>
+      <article class="project">
+        <h3 class="exp-role">HelpingMinds</h3>
+        <p class="exp-company">NDIS business application · Aquip.io</p>
+        <p class="exp-desc">Contributed to billing workflows, reporting, and administrative access controls for an Australian NDIS application. Wrote database scripts and queries to support billing logic and dynamic reports.</p>
+        <div class="tags"><span class="tag">.NET</span><span class="tag">Blazor</span><span class="tag">React</span><span class="tag">PostgreSQL</span><span class="tag">Azure</span><span class="tag">Permissions</span></div>
+      </article>
     </section>
 
     <!-- SKILLS -->
     <section class="section" id="skills">
-      <p class="section-label">Skills</p>
+      <h2 class="section-label">Skills</h2>
 
-      <div class="skills-block">
-        <p class="skills-block-title">Primary stack</p>
-        <div class="skill-pills">
-          <span class="skill-pill highlight">.NET / C#</span>
-          <span class="skill-pill highlight">React</span>
-          <span class="skill-pill highlight">Telerik Reporting</span>
-        </div>
-      </div>
-
-      <div class="skills-block">
-        <p class="skills-block-title">Also worked with</p>
-        <div class="skill-pills">
-          <span class="skill-pill">Node.js</span>
-          <span class="skill-pill">Golang</span>
-          <span class="skill-pill">JavaScript</span>
-          <span class="skill-pill">HTML / CSS</span>
-          <span class="skill-pill">REST APIs</span>
-          <span class="skill-pill">CMS Development</span>
-        </div>
-      </div>
-
-      <div class="skills-block">
-        <p class="skills-block-title">Soft skills</p>
-        <div class="skill-pills">
-          <span class="skill-pill">Remote Collaboration</span>
-          <span class="skill-pill">Enterprise Delivery</span>
-          <span class="skill-pill">Client Outsourcing</span>
-        </div>
-      </div>
+      <div class="skills-block"><h3 class="skills-block-title">Application development</h3><div class="skill-pills"><span class="skill-pill">C# / .NET</span><span class="skill-pill">ASP.NET Core</span><span class="skill-pill">Blazor</span><span class="skill-pill">React</span><span class="skill-pill">JavaScript / TypeScript</span><span class="skill-pill">Node.js / Express</span><span class="skill-pill">Next.js</span><span class="skill-pill">Go</span></div></div>
+      <div class="skills-block"><h3 class="skills-block-title">Data and delivery</h3><div class="skill-pills"><span class="skill-pill">PostgreSQL</span><span class="skill-pill">SQL Server</span><span class="skill-pill">MySQL</span><span class="skill-pill">Azure App Service</span><span class="skill-pill">Azure Functions</span><span class="skill-pill">Azure DevOps / YAML</span><span class="skill-pill">Git</span><span class="skill-pill">Docker</span></div></div>
+      <div class="skills-block"><h3 class="skills-block-title">Integrations and document workflows</h3><div class="skill-pills"><span class="skill-pill">REST APIs</span><span class="skill-pill">OpenAI API integration</span><span class="skill-pill">Conversation context</span><span class="skill-pill">Playwright PDF generation</span><span class="skill-pill">PDF merging</span><span class="skill-pill">Telerik Reporting</span></div></div>
     </section>
 
     <p class="footer-note">
       Designed &amp; built by <strong style="color:var(--text-soft)">Brylle John Yatong</strong>.<br>
-      Reach out via <a href="https://www.linkedin.com/in/brylle-john-yatong-b26660233/" target="_blank">LinkedIn</a>.
+      Reach out by <a href="mailto:brylleyatong@gmail.com">email</a> or <a href="https://www.linkedin.com/in/brylle-john-yatong-b26660233/" target="_blank" rel="noopener noreferrer">LinkedIn</a>.
     </p>
 
   </main>
